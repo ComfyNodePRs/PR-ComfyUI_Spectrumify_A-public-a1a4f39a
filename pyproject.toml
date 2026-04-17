@@ -1,0 +1,39 @@
+[project]
+name = "comfyui-spectrumify"
+description = "ZX Spectrum pixel-art converter for ComfyUI. Based on spectrumify-public by JGF."
+version = "0.1.0"
+license = { file = "LICENSE" }
+authors = [{ name = "JGF (Jose Gomez Freelance)" }]
+requires-python = ">=3.9"
+dependencies = [
+    "Pillow>=9.0",
+    "numpy>=1.20",
+]
+
+[project.urls]
+Repository = "https://github.com/JoseGomezFreelance/ComfyUI_Spectrumify_A-public"
+Homepage   = "https://github.com/JoseGomezFreelance/spectrumify-public"
+
+[tool.comfy]
+PublisherId = "josegomezfreelance"
+DisplayName = "Spectrumify (ZX)"
+Icon = ""
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.coverage.run]
+source = ["."]
+omit = [
+    "tests/*",
+    ".venv/*",
+    "docs/*",
+    "examples/*",
+    "setup.py",
+]
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = false
+fail_under = 80

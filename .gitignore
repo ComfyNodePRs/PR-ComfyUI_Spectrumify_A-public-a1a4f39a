@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+.DS_Store
+.venv/
+venv/
+env/
+temp/
+output/
+*.egg-info/
+build/
+dist/
+
+# Claude
+.claude/
