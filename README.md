@@ -13,21 +13,7 @@ inline preview and optional GIF export.
 
 ## Screenshot
 
-_Placeholder — drop a screenshot of the node wired in a ComfyUI workflow here._
-
-```
-┌────────────── Spectrumify (ZX) ──────────────┐
-│ image ──────┐                                │
-│             │  size:        MEDIUM (153px)   │
-│             │  color_mode:  16 Colors        │
-│             │  pixel_scale: [ ====4====  ]   │
-│             │  save_gif:    ( ) skip         │
-│             ▼                                │
-│  spectrumified ─▶                            │
-└──────────────────────────────────────────────┘
-```
-(ESTÁ EN LA CARPETA assets)
-
+![Spectrumify node](assets/ComfyUI_Spectrumify_JGF.jpeg)
 
 ## Installation
 
@@ -42,7 +28,7 @@ _Placeholder — drop a screenshot of the node wired in a ComfyUI workflow here.
 ```bash
 cd ComfyUI/custom_nodes
 git clone https://github.com/JoseGomezFreelance/ComfyUI_Spectrumify_A-public.git
-cd ComfyUI_Spectrumify
+cd ComfyUI_Spectrumify_A-public
 pip install -r requirements.txt
 ```
 
@@ -87,22 +73,22 @@ can be exercised in isolation.
 
 ## Speedrun
 
-Este nodo se escribió en modo *speedrun*.
-Tiempo total del cronómetro: **20 min 40 s**, en una única sesión de
-Claude Code (Opus 1M Max) pilotada por JGF.
+This node was written in *speedrun* mode.
+Total wall-clock time: **20 min 40 s**, in a single session of
+Claude Code (Opus 1M Max) piloted by JGF.
 
-| Hito | Tiempo |
+| Milestone | Time |
 |---|---|
-| Generación completa del paquete (código + tests + README + LICENSE) | ~10 min 43 s |
-| Análisis de seguridad y reputación de dependencias ([docs/](docs/ComfyUI_Spectrumify_A_Analisis_Seguridad_Dependencias.md)) | ~entre 10:43 y 12:00 |
-| Instalación de dependencias en `.venv` + primera pasada de pytest | incluido |
-| Depuración de 14 fallos (shape BW, expectativas de paleta, importlib) | incluido |
-| **144 tests verdes, 98,18 % de cobertura** | **20 min 40 s** |
+| Full package generation (code + tests + README + LICENSE) | ~10 min 43 s |
+| Dependency security & reputation analysis ([docs/](docs/ComfyUI_Spectrumify_A_Dependency_Security_Analysis.md)) | ~between 10:43 and 12:00 |
+| Dependency install into `.venv` + first pytest run | included |
+| Debugging 14 failures (BW shape, palette expectations, importlib) | included |
+| **144 tests passing, 98.18% coverage** | **20 min 40 s** |
 
-Estimación del informe técnico interno: 2-4 horas. Resultado real: **~1/6 de ese
-presupuesto**.
+Internal technical report estimate: 2-4 hours. Actual result: **~1/6 of that
+budget**.
 
-> Por cierto el tiempo en elaborar el informe interno original fue de 1 hora.
+> By the way, writing the original internal report took 1 hour.
 
 ## License
 
